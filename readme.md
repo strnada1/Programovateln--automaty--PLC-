@@ -183,16 +183,16 @@ Jste v roli projektanta automatizačních systémů. Zákazník požaduje navrhn
 | **2**  | Centrální jednotka (CPU)                    | `CP-2007` *(např. CP-2007 nebo CP-2005)*| `TXN 120 07.x1xDxN`|`14× volitelný vstup (DI/AI), 11× reléový výstup, 2× výstup 0–10 V / PWM`|
 | **3**  | Rozšiřující modul 1 (sběrnice TCL2)         | `IB - 1301` *(např. IB-1301)*| `TNX 11301` | `12× DI 24 V DC`|
 | **4**  | Rozšiřující modul 2 (sběrnice TCL2)         | `IC-1701` *(např. OS-1401)* | `TXN 117 01`| `8× DI, 4× DO/PWM, 4× tranzistorový výstup`|
-| **5**  | Případný další submodul / zakončení         | `...` *(např. zakončovací člen TCL2)* | `...`                      | `...`                                                |
+| **5**  | Případný další submodul / zakončení         | `IC-1701` *(např. zakončovací člen TCL2)* | `TNX 117 01`| `8× DI, 4× DO/PWM, 4× tranzistorový výstup`|
 
 2. **Vyhodnocení I/O bilance a projektové rezervy:**
    - Doplňte počty a vypočítejte výslednou rezervu pro budoucí rozšíření linky:
 
 | Typ signálu | Požadavek linky | Celková kapacita navržené sestavy Teco | Rezerva (počet volných svorek) | Výsledná rezerva v % |
 | :--- | :--- | :--- | :--- | :--- |
-| **Digitální vstupy (DI)** | 23 | `30` | `7` | `23,3 %` |
+| **Digitální vstupy (DI)** | 23 | `42` | `19` | `45,2 %` |
 | **Analogové vstupy (AI: 4–20mA, PT)**| 7 | `14` | `7` | `50 %` |
-| **Tranzistorové výstupy (DO tranzistor + PWM)** | 6 (4 PWM + 2 DO)| `6` | `0` | `0 %` |
+| **Tranzistorové výstupy (DO tranzistor + PWM)** | 6 (4 PWM + 2 DO)| `10` | `4` | `40 %` |
 | **Reléové výstupy (DO relé 230 V)**| 3 | `11` | `8` | `72,7 %` |
 
 3. **Proudová bilance a dimenzování napájecího zdroje 24 V DC:**
